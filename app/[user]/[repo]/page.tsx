@@ -14,7 +14,7 @@ import Link from "next/link";
 export default async function RepoPage({
   params,
 }: {
-  params: { user: string; repo: string };
+  params: Promise<{ user: string; repo: string }>;
 }) {
   const { user, repo } = await params;
 
